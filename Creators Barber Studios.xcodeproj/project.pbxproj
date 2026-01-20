@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A5E998972EF837C500A5A3A4 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A5E998962EF837C500A5A3A4 /* GoogleService-Info.plist */; };
+		A5E9989A2EF8397800A5A3A4 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A5E998992EF8397800A5A3A4 /* FirebaseAuth */; };
+		A5E9989C2EF8397800A5A3A4 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A5E9989B2EF8397800A5A3A4 /* FirebaseFirestore */; };
+		A5E9989E2EF8397800A5A3A4 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = A5E9989D2EF8397800A5A3A4 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A5874C552EF48B4200EB77E3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +34,42 @@
 		A5874C452EF48B4100EB77E3 /* Creators Barber Studios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Creators Barber Studios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A5874C542EF48B4200EB77E3 /* Creators Barber StudiosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Creators Barber StudiosTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A5874C5E2EF48B4200EB77E3 /* Creators Barber StudiosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Creators Barber StudiosUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5B56C0A2F1F37C900006FBA /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		A5E998962EF837C500A5A3A4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A5E998822EF770A900A5A3A4 /* Exceptions for "Creators Barber Studios" folder in "Creators Barber Studios" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.swift,
+			);
+			target = A5874C442EF48B4100EB77E3 /* Creators Barber Studios */;
+		};
+		A5E9988C2EF7721900A5A3A4 /* Exceptions for "Creators Barber Studios" folder in "Creators Barber StudiosTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"BebasNeue-Regular.ttf",
+			);
+			target = A5874C532EF48B4200EB77E3 /* Creators Barber StudiosTests */;
+		};
+		A5E9988D2EF7721900A5A3A4 /* Exceptions for "Creators Barber Studios" folder in "Creators Barber StudiosUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"BebasNeue-Regular.ttf",
+			);
+			target = A5874C5D2EF48B4200EB77E3 /* Creators Barber StudiosUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A5874C472EF48B4100EB77E3 /* Creators Barber Studios */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A5E998822EF770A900A5A3A4 /* Exceptions for "Creators Barber Studios" folder in "Creators Barber Studios" target */,
+				A5E9988C2EF7721900A5A3A4 /* Exceptions for "Creators Barber Studios" folder in "Creators Barber StudiosTests" target */,
+				A5E9988D2EF7721900A5A3A4 /* Exceptions for "Creators Barber Studios" folder in "Creators Barber StudiosUITests" target */,
+			);
 			path = "Creators Barber Studios";
 			sourceTree = "<group>";
 		};
@@ -52,6 +90,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5E9989A2EF8397800A5A3A4 /* FirebaseAuth in Frameworks */,
+				A5E9989C2EF8397800A5A3A4 /* FirebaseFirestore in Frameworks */,
+				A5E9989E2EF8397800A5A3A4 /* FirebaseStorage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,10 +116,12 @@
 		A5874C3C2EF48B4100EB77E3 = {
 			isa = PBXGroup;
 			children = (
+				A5B56C0A2F1F37C900006FBA /* .gitignore */,
 				A5874C472EF48B4100EB77E3 /* Creators Barber Studios */,
 				A5874C572EF48B4200EB77E3 /* Creators Barber StudiosTests */,
 				A5874C612EF48B4200EB77E3 /* Creators Barber StudiosUITests */,
 				A5874C462EF48B4100EB77E3 /* Products */,
+				A5E998962EF837C500A5A3A4 /* GoogleService-Info.plist */,
 			);
 			sourceTree = "<group>";
 		};
@@ -112,6 +155,9 @@
 			);
 			name = "Creators Barber Studios";
 			packageProductDependencies = (
+				A5E998992EF8397800A5A3A4 /* FirebaseAuth */,
+				A5E9989B2EF8397800A5A3A4 /* FirebaseFirestore */,
+				A5E9989D2EF8397800A5A3A4 /* FirebaseStorage */,
 			);
 			productName = "Creators Barber Studios";
 			productReference = A5874C452EF48B4100EB77E3 /* Creators Barber Studios.app */;
@@ -195,6 +241,9 @@
 			);
 			mainGroup = A5874C3C2EF48B4100EB77E3;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A5E998982EF8397800A5A3A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A5874C462EF48B4100EB77E3 /* Products */;
 			projectDirPath = "";
@@ -212,6 +261,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5E998972EF837C500A5A3A4 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -395,16 +445,22 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = V3DBPLEPPQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Creators-Barber-Studios-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Creator;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We use photos to upload and share images in the shop app.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -427,16 +483,22 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = V3DBPLEPPQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Creators-Barber-Studios-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Creator;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We use photos to upload and share images in the shop app.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -578,6 +640,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A5E998982EF8397800A5A3A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A5E998992EF8397800A5A3A4 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5E998982EF8397800A5A3A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A5E9989B2EF8397800A5A3A4 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5E998982EF8397800A5A3A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		A5E9989D2EF8397800A5A3A4 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5E998982EF8397800A5A3A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A5874C3D2EF48B4100EB77E3 /* Project object */;
 }

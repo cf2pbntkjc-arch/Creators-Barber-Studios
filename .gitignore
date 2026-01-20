@@ -1,0 +1,14 @@
+
+# Firebase
+GoogleService-Info.plist
+
+# Xcode user data
+*.xcuserdata
+*.xcuserstate
+
+# Derived data
+DerivedData/
+build/
+
+# macOS junk
+.DS_Store
